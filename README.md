@@ -17,5 +17,3 @@ Jawaban otomatis disusun Gemini dari maksimal 8 abstrak. Setiap pengguna memasuk
 - Jurnal yang tidak terdaftar di DOAJ tidak muncul.
 - Maksimal 1.000 hasil per pencarian.
 
-## Menjalankan
-Buka `index.html` di browser. Untuk online: Settings → Pages → *Deploy from a branch* → `main` / `(root)`.
